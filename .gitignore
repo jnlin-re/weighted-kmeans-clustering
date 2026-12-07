@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL build caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.o
+*.obj
+*.exp
+*.lib
+*.pdb
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments & IDE settings
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Large local datasets (not tracked in Git)
+学习增强加权聚类数据集/
+datasets/raw/
+*.hdf5
+*.h5
+*.mat
+*.dat
+*.zip
+
+# Personal documents & OS metadata
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db
